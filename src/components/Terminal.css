@@ -1,0 +1,521 @@
+/* =================================
+   TERMINAL SECTION
+================================= */
+
+.terminal-section {
+  position: relative;
+  padding: 120px 7% 130px;
+  background: #000000;
+  overflow: hidden;
+}
+
+/* =================================
+   HEADING
+================================= */
+
+.terminal-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.terminal-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: #999;
+}
+
+.terminal-heading h2 {
+  margin-top: 17px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(35px, 5vw, 55px);
+  font-weight: 600;
+  letter-spacing: -0.065em;
+  color: #999;
+}
+
+.terminal-heading h2 span {
+  color: #999;
+}
+
+.terminal-heading p {
+  margin-top: 12px;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  color: #777;
+}
+
+/* =================================
+   BLACK OUTER CONTAINER
+================================= */
+
+.terminal-outer {
+  position: relative;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 27px;
+  background: #080808;
+  border: 1px solid #222;
+  border-radius: 20px;
+  box-shadow:
+    0 25px 70px rgba(0, 0, 0, 0.15),
+    inset 0 1px 1px rgba(255, 255, 255, 0.06);
+}
+
+/* =================================
+   OUTER LABELS
+================================= */
+
+.terminal-top-label,
+.terminal-bottom-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #999;
+  font-family: "Inter", sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.terminal-top-label {
+  margin-bottom: 18px;
+}
+
+.terminal-bottom-label {
+  margin-top: 18px;
+}
+
+/* =================================
+   TERMINAL WINDOW
+================================= */
+
+.terminal-window {
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #dcdcdc;
+  border-radius: 12px;
+  color: #171717;
+}
+
+/* =================================
+   TERMINAL HEADER
+================================= */
+
+.terminal-window-header {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 17px;
+  background: #f4f4f4;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.terminal-window-controls {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.terminal-control {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.terminal-control.red {
+  background: #ff5f57;
+}
+
+.terminal-control.yellow {
+  background: #febc2e;
+}
+
+.terminal-control.green {
+  background: #28c840;
+}
+
+.terminal-window-title {
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  color: #777;
+}
+
+.terminal-header-right {
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  color: #999;
+}
+
+/* =================================
+   TERMINAL BODY
+================================= */
+
+.terminal-body {
+  height: 340px;
+  overflow-y: auto;
+  padding: 25px 27px;
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  line-height: 1.8;
+  scrollbar-width: thin;
+  scrollbar-color: #ccc transparent;
+}
+
+.terminal-body::-webkit-scrollbar {
+  width: 5px;
+}
+
+.terminal-body::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+/* =================================
+   WELCOME TEXT
+================================= */
+
+.terminal-welcome {
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.terminal-welcome strong {
+  color: #111;
+}
+
+/* =================================
+   COMMAND LINE
+================================= */
+
+.terminal-command-line,
+.terminal-input-line {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.terminal-command-line {
+  margin-top: 12px;
+}
+
+.terminal-prompt {
+  color: #15934c;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.terminal-command {
+  color: #111;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* =================================
+   OUTPUT
+================================= */
+
+.terminal-output {
+  margin: 5px 0 12px 0;
+  padding-left: 0;
+  color: #555;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.8;
+}
+
+.terminal-output-cursor {
+  display: inline-block;
+  width: 7px;
+  height: 14px;
+  margin-left: 3px;
+  background: #15934c;
+  vertical-align: middle;
+  animation: terminalBlink 0.8s steps(2, start) infinite;
+}
+
+@keyframes terminalBlink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* =================================
+   INPUT LINE
+================================= */
+
+.terminal-input-line {
+  min-height: 25px;
+  position: relative;
+  gap: 9px;
+  align-items: baseline;
+}
+
+/* Input wrapper */
+
+.terminal-input-wrapper {
+  position: relative;
+  display: inline-flex;
+  flex: 1;
+  min-width: 50px;
+  height: 18px;
+  align-items: center;
+}
+
+/* Actual input */
+
+.terminal-input-wrapper input {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 18px;
+  padding: 0;
+  margin: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  color: #171717;
+
+  caret-color: transparent;
+}
+
+/* Invisible text measurement */
+
+.terminal-input-measure {
+  position: absolute;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+  white-space: pre;
+  pointer-events: none;
+
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+}
+
+/* Moving black cursor */
+
+.terminal-input-cursor {
+  position: absolute;
+  top: 50%;
+  left: var(--cursor-left, 0px);
+
+  width: 7px;
+  height: 14px;
+
+  background: #171717;
+  transform: translateY(-50%);
+  pointer-events: none;
+
+  animation: terminalInputBlink 1s steps(2, start) infinite;
+  z-index: 2;
+}
+
+@keyframes terminalInputBlink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Hide cursor when input is not focused */
+
+.terminal-input-wrapper input:not(:focus) ~ .terminal-input-cursor {
+  opacity: 0;
+}
+
+/* =================================
+   TERMINAL FOOTER
+================================= */
+
+.terminal-window-footer {
+  height: 27px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 17px;
+  background: #f4f4f4;
+  border-top: 1px solid #e5e5e5;
+
+  font-family: "Inter", sans-serif;
+  font-size: 9px;
+  color: #999;
+  letter-spacing: 0.08em;
+}
+
+/* =================================
+   COMMAND SUGGESTIONS
+================================= */
+
+.terminal-suggestions {
+  max-width: 1100px;
+  margin: 25px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.terminal-suggestions-label {
+  margin-right: 8px;
+  color: #999;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.terminal-suggestions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+
+  border: 1px solid #dedede;
+  border-radius: 50px;
+
+  background: transparent;
+  color: #999;
+
+  font-family: "Courier New", monospace;
+  font-size: 12px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.terminal-suggestions button span {
+  color: #999;
+  transition: transform 0.25s ease;
+}
+
+.terminal-suggestions button:hover {
+  background: #999;
+  color: #111;
+  border-color: #fff;
+  transform: translateY(-3px);
+}
+
+.terminal-suggestions button:hover span {
+  color: #111;
+  transform: translate(2px, -2px);
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+  .terminal-section {
+    padding: 90px 5% 100px;
+  }
+
+  .terminal-outer {
+    padding: 17px;
+    border-radius: 15px;
+  }
+
+  .terminal-body {
+    height: 330px;
+    padding: 20px 16px;
+    font-size: 12px;
+  }
+
+  .terminal-window-title {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .terminal-suggestions {
+    gap: 8px;
+  }
+
+  .terminal-suggestions-label {
+    width: 100%;
+    text-align: center;
+    margin: 0 0 5px;
+  }
+
+  .terminal-suggestions button {
+    padding: 9px 12px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .terminal-section {
+    padding: 75px 5% 85px;
+  }
+
+  .terminal-heading {
+    margin-bottom: 35px;
+  }
+
+  .terminal-heading p {
+    font-size: 12px;
+  }
+
+  .terminal-outer {
+    padding: 12px;
+  }
+
+  .terminal-top-label,
+  .terminal-bottom-label {
+    font-size: 7px;
+    letter-spacing: 0.07em;
+  }
+
+  .terminal-window-header {
+    padding: 0 11px;
+  }
+
+  .terminal-body {
+    height: 320px;
+    padding: 17px 12px;
+    font-size: 11px;
+  }
+
+  .terminal-input-wrapper input,
+  .terminal-input-measure {
+    font-size: 11px;
+  }
+
+  .terminal-prompt {
+    font-size: 10px;
+  }
+}
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .terminal-input-cursor,
+  .terminal-output-cursor {
+    animation: none;
+  }
+
+  .terminal-suggestions button {
+    transition: none;
+  }
+}
