@@ -37,6 +37,15 @@ const PROJECTS = [
     gradient: "linear-gradient(135deg, #2b1a10, #8a4b1f)",
     link: "https://github.com/prithewjraj/status_update_tracker",
   },
+  {
+    id: 4,
+    title: "Portfolio Website",
+    category: "Real Project",
+    tags: ["React","Vite","CSS", "JavaScript","Firebase"],
+    image: "/images/projects/portfolio.png",
+    gradient: "linear-gradient(135deg, #2b1a10, #8a4b1f)",
+    link: "https://github.com/prithewjraj/portfolio"
+  },
 ];
 
 function SelectedWork() {
