@@ -15,7 +15,7 @@ const PROJECTS = [
     title: "Document OCR & Layout Analysis System",
     category: "Real Project",
     tags: ["FastAPI", "React", "OCR"],
-    image: "/images/projects/ocr.png",
+    image: "/images/ocr.png",
     gradient: "linear-gradient(135deg, #1b1b2f, #3a3a66)",
     link: "https://github.com/prithewjraj",
   },
@@ -30,7 +30,7 @@ const PROJECTS = [
   },
   {
     id: 3,
-    title: "Status Update Tracker for Tech Clubs",
+    title: "Status Update Tracker for Organizations",
     category: "Real Project",
     tags: ["Flutter", "Firebase", "Mobile App"],
     image: "/images/projects/tracker.png",

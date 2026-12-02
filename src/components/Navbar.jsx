@@ -7,7 +7,7 @@ function Navbar() {
       </a>
 
       <nav className="nav-links">
-        <a href="#selected-work">Work <span>[03]</span></a>
+        <a href="#selected-work">Work <span>[04]</span></a>
         <a href="#services">Skills <span>[03]</span></a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
