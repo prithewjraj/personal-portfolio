@@ -418,14 +418,21 @@
 
 @media (max-width: 480px) {
   .chat-window {
-    left: auto;
-    right: 12px;
+    position: fixed !important;
+
+    left: 50% !important;
+    right: auto !important;
+
+    width: calc(100vw - 32px) !important;
+    max-width: 360px;
+
     bottom: 85px;
 
-    width: min(360px, calc(100vw - 24px));
     height: min(490px, calc(100dvh - 120px));
 
-    border-radius: 16px;
+    transform: translateX(-50%);
+    animation: chatWindowOpenMobile 0.35s
+      cubic-bezier(0.16, 1, 0.3, 1);
   }
 
   .chat-header {
@@ -475,15 +482,25 @@
   }
 }
 
+@keyframes chatWindowOpenMobile {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 20px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
 /* ================================
    SMALL MOBILE
 ================================ */
 
 @media (max-width: 350px) {
   .chat-window {
-    left: 8px;
-    right: 8px;
-    width: auto;
+    width: calc(100vw - 20px) !important;
   }
 
   .chat-header {
