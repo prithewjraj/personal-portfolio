@@ -49,14 +49,14 @@ function Hero() {
         onMouseLeave={handleMouseLeave}
       >
         <img
-          src="/images/profile_bandw.png"
+          src="/images/profile_bandw.webp"
           alt="Prithew black and white portrait"
           className="portrait-image portrait-bw"
           draggable="false"
         />
 
         <img
-          src="/images/profile_colour.png"
+          src="/images/profile_colour.webp"
           alt=""
           aria-hidden="true"
           className="portrait-image portrait-color"

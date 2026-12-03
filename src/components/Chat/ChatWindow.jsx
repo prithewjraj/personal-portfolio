@@ -233,7 +233,7 @@ function ChatWindow({ onClose }) {
       <div className="chat-header">
         <div className="chat-profile">
           <img
-            src="/images/profile_colour.png"
+            src="/images/profile_colour.webp"
             alt="Prithew Raj"
           />
 
@@ -266,7 +266,7 @@ function ChatWindow({ onClose }) {
         <div className="chat-welcome">
           <div className="chat-welcome-avatar">
             <img
-              src="/images/profile_colour.png"
+              src="/images/profile_colour.webp"
               alt=""
             />
           </div>

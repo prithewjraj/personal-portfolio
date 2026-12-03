@@ -17,7 +17,7 @@ function ChatButton() {
         aria-label={isOpen ? "Close chat" : "Let's Chat"}
       >
         <img
-          src="/images/profile_bandw.png"
+          src="/images/profile_bandw.webp"
           alt=""
           className="chat-trigger-avatar"
         />
